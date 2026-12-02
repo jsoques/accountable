@@ -7,7 +7,6 @@ The repo starts as docs only; the app is built day by day during the course.
 
 - `docs/intent.md`: what we're building — read before any build work
 - `docs/TECH_STACK.md`: the stack, commands, and how tests run — source of truth, not this file
-- `docs/BRAND.md`: the look, for UI work
 - `docs/STATUS.md`: what's done so far — update it when you finish a piece of work
 
 ## How the course drives the work

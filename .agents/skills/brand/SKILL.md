@@ -1,4 +1,13 @@
+---
+name: brand
+description: Use when doing any UI work in this project — building or changing pages, screens, components, layouts, charts, emails, or copy — and whenever colors, fonts, surfaces, visual style, or writing tone come up.
+---
+
 # Brand
+
+## Overview
+
+The visual and verbal identity of Accountable. Any UI work follows these rules: the fonts, color scheme, surfaces, and tone below are the source of truth.
 
 ## Fonts
 
@@ -31,8 +40,8 @@ Panels are rounded with no outline. Sea Green and Marigold are too bright for sm
 
 ## Avoid
 
-Avoid borders on one edge of panels, or single-line borders at top of page.
-Avoid over-use of gradient fills.
+- Avoid borders on one edge of panels, or single-line borders at top of page.
+- Avoid over-use of gradient fills.
 
 ## Tone
 
